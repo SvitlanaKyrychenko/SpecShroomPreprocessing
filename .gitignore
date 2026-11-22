@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.idea/
+*.log
+# Your data and everything the scripts write; only the empty folders are in git.
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep

@@ -1,0 +1,4 @@
+setup,capture_condition,type_environment,device,range,range_value,illumination,illumination_geometry,reference_white,white_reference_file,coor_uncert,latitude,longitude,gt_labels,sample_rule,margin_px,capture_file,white_file,dark_file,header_date,date_format,header_exposure,header_latitude,header_longitude
+field_camera,uncontrolled,forest,Specim IQ,1;0,400;1000,natural daylight,variable geometry,99% Spectralon,white_references/white_tile.csv,5,,,background;cap;gills;stalk;white_ref,per_species,,,,,,%d-%m-%Y,,,
+lab_scanner,controlled,lab,Specim V10,1;0,400;1000,2 halogen lamps,bilateral 45°/0°,99% Spectralon,white_references/white_tile.csv,5000,60.1699,24.9384,background;cap;gills;stalk,per_instance,5,,,,,,,,
+lab_pair,controlled,lab,Specim V10 and N25,1;1,400;2400,2 halogen lamps,bilateral 45°/0°,99% Spectralon,white_references/white_tile.csv,5000,60.1699,24.9384,background;cap;gills;stalk,per_instance,2,,,,,,,,

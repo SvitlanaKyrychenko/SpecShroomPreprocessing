@@ -1,0 +1,3 @@
+code,scientific_name,finnish_name,kingdom,phylum,class,order,family,genus,specific_epithet,poisonous,region,district,biogeographical_region
+RUS_PAL,Russula paludosa,Isohapero,Fungi,Basidiomycota,Agaricomycetes,Russulales,Russulaceae,Russula,paludosa,0,Uusimaa,Helsinki,hemiboreal
+AMA_VIR,Amanita virosa,Valkokärpässieni,Fungi,Basidiomycota,Agaricomycetes,Agaricales,Amanitaceae,Amanita,virosa,1,Uusimaa,Helsinki,hemiboreal

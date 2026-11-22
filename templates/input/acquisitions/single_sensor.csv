@@ -1,0 +1,4 @@
+capture_1,annotation,annotation_format,setup,crop_rows,crop_cols,date,latitude,longitude,white_capture,dark_capture
+field_2024-08-28/scene_001/capture/scene_001,labels/my_field/scene_001.json,labelme,field_camera,,,,,,,
+field_2024-08-28/scene_002/capture/scene_002,labels/my_field/scene_002.csv,mask_image,field_camera,0:450,0:512,2024-08-28,60.2055,24.6559,,
+lab_2024-08-29/scan_0001/capture/scan_0001,labels/my_scans/scan_0001.json,labelme,lab_scanner,,,,,,lab_2024-08-29/references/capture/WHITEREF_scan_0001,lab_2024-08-29/references/capture/DARKREF_scan_0001

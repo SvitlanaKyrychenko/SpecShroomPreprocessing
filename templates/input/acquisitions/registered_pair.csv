@@ -1,0 +1,3 @@
+capture_1,capture_2,annotation,annotation_format,annotation_grid,setup,crop_rows,crop_cols,date,latitude,longitude
+lab_2024-08-29/vnir_scan_0010/capture/vnir_scan_0010,lab_2024-08-29/swir_scan_0010/capture/swir_scan_0010,labels/my_pairs/vnir_scan_0010.json,labelme,capture_1,lab_pair,,,,,
+lab_2024-08-29/vnir_scan_0011/capture/vnir_scan_0011,lab_2024-08-29/swir_scan_0011/capture/swir_scan_0011,labels/my_pairs/swir_scan_0011.csv,mask_image,capture_2,lab_pair,,,,,

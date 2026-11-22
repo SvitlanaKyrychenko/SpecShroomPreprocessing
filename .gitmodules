@@ -1,0 +1,3 @@
+[submodule "matlab/HyperspectralSplicingCorrection"]
+	path = matlab/HyperspectralSplicingCorrection
+	url = https://github.com/federigr/HyperspectralSplicingCorrection.git

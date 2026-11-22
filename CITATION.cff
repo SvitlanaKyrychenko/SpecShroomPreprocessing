@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Hyperspectral preprocessing"
+authors:
+  - family-names: Kyrychenko
+    given-names: Svitlana
+    affiliation: University of Eastern Finland
+repository-code: "https://github.com/SvitlanaKyrychenko/SpecShroom-preprocessing"
+license: MIT

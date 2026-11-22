@@ -1,0 +1,46 @@
+# Preprocessing configuration: paths and processing parameters.
+# What is processed is listed in input/acquisitions/<dataset>.csv; fixed metadata of each acquisition
+# setup (camera, illumination, white tile, capture layout, sample rule) is in input/metadata/setups.csv.
+# Copy this file to input/config.yaml and set the paths for your machine; the scripts read
+# input/config.yaml (or --config). Relative paths are relative to the repository.
+
+paths:
+  # Folder with the camera captures.
+  raw_root: "input/raw"
+  # Intermediate results of steps 2-4 (reflectance, registered and fused cubes, homographies).
+  temp_dir: "output/temp"
+  # Each dataset is written to <out_dir>/<dataset>/.
+  out_dir: "output"
+  # MATLAB executable, used by step 4 (spectral fusion).
+  matlab: "matlab"
+
+# Step 1. Input and band selection (nm, inclusive), per capture.
+band_selection:
+  capture_1: [400, 1000]
+  capture_2: [980, 2400]
+
+# Step 3. Spatial registration of capture 1 onto the grid of capture 2 (pipeline registered_pair).
+registration:
+  capture_1_band_nm: 978      # the nearest band is used
+  capture_2_band_nm: 983      # the nearest band is used
+  lowe_ratio: 0.75
+  ransac_reprojection_threshold_px: 3.0
+  seed: 0                 # random seed of RANSAC
+
+# Step 4. Spectral fusion (logistic splicing correction, Grillini et al. 2023).
+fusion:
+  move_factor: 0          # 0..1: 0 = only capture 1 is rescaled to capture 2, 1 = only capture 2
+                          # to capture 1, 0.5 = both are moved to their mean
+
+# Step 5. Registration validation bands (nm).
+registration_validation:   # one band of each capture; the capture_1 band is read from the fused cube
+  capture_1_band_nm: 978
+  capture_2_band_nm: 983
+  mi_bins: 64
+
+# Step 6. Labels.
+labels:
+  names: [background, cap, gills, stalk, white_ref]
+  invalid_label: -1
+  max_valid_reflectance: 2.0
+  mark_negative_invalid: false   # true: negative reflectance is also marked invalid
