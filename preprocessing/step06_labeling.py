@@ -2,7 +2,7 @@
 Step 6. Labeling.
 
 Region values: background 0, cap 1, gills 2, stalk 3, white reference 4. Where regions overlap,
-the higher value wins. Pixels with a non-finite reflectance or a reflectance above
+the higher value wins. Pixels with a non-finite or negative reflectance, or a reflectance above
 labels.max_valid_reflectance in any band are set to -1 and excluded from all statistics.
 
 Annotation files are read by a reader chosen per acquisition (column annotation_format of
@@ -170,7 +170,8 @@ def region_map(instances, shape):
 
 
 def mark_invalid_pixels(cfg, cube, mask):
-    """Set -1 where any band is NaN, +-inf or above the maximum valid reflectance."""
+    """Set -1 where any band is NaN, +-inf, above the maximum valid reflectance or (mark_negative_invalid)
+    negative."""
     lab = cfg["labels"]
     with np.errstate(invalid="ignore"):
         bad = ~np.isfinite(cube) | (cube > lab["max_valid_reflectance"])

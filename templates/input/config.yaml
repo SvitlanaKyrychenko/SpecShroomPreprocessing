@@ -43,4 +43,4 @@ labels:
   names: [background, cap, gills, stalk, white_ref]
   invalid_label: -1
   max_valid_reflectance: 2.0
-  mark_negative_invalid: false   # true: negative reflectance is also marked invalid
+  mark_negative_invalid: true    # negative reflectance is invalid too (false: only NaN, +-inf and > 2)
