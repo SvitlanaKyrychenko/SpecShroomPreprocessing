@@ -28,7 +28,6 @@ preprocessing/stepNN_*.py  one file per step (see Pipeline)
 utils/                     helpers: configuration and tables, ENVI reading, intermediate cubes, HDF5 writing
 reference_data/            CIE 1931 2-degree colour-matching functions and D65 (1 nm), for the RGB images
 matlab/                    run_fusion.m, calling HS_splice of HyperspectralSplicingCorrection (git submodule)
-tests/                     tests of label parsing and sample numbering
 
 input/                     input data (see "Preparing input/")
 output/                    all outputs of the scripts
@@ -260,7 +259,6 @@ Labelme shape description, or the `number` column) replaces the count.
 python preprocess.py --pipeline single_sensor --dataset my_scans                  # all steps
 python preprocess.py --pipeline single_sensor --dataset my_scans --n 5            # first 5 samples
 python preprocess.py --pipeline registered_pair --dataset my_pairs --stop-after 3 # up to registration, no MATLAB
-python -m pytest tests                                                           # or: python tests/test_labels.py
 ```
 
 The results of steps 2–4 are cached in `output/temp/`; a re-run reads them from there. Deleting a
